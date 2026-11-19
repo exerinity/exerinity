@@ -1,9 +1,10 @@
 # haii!!! :33 haiii ^_^ hewwo!!1!1! >////<
 Welcome to my extremely bizarre and untidy GitHub profile! Almost everything, if not everything I've made was created because I couldn't find something exactly right to fit my needs. Which translates to, all of this is absolute lunacy code, or rip-offs of things through the eyes of someone unhinged. Enjoy!! 
 
-I predominantly write in TypeScript and JavaScript, but I also know some bits of C and Scala. I mostly work with React.
+I predominantly write in JavaScript (or TypeScript) and Scala. I also know a few tidbits of C, and I mostly work with React. React, either with Vite or Webpack, vanilla CSS or StyleX, that kind of boring stuff...
 
-## My shit
+## [My shit](https://exerinity.com/work)
+### >>> [Full list](https://exerinity.com/work) <<<
 ### [Xebrine](https://xebrine.exerinity.com) ([source](https://github.com/exerinity/xebrine)) 
 An advanced PWA desktop music player made with React with a ton more features
 
@@ -13,8 +14,6 @@ An advanced PWA desktop music player made with React with a ton more features
 A semi-advanced PWA music player written in vanilla JavaScript with a ton of features
 
 ![](https://i.exerinity.com/voxity.png)
-
-### [Full list](https://exerinity.com/work)
   
 ## [Stats](https://github.com/anuraghazra/github-readme-stats)
   
