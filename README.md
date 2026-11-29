@@ -6,6 +6,6 @@ I predominantly write in JavaScript (or TypeScript) and Scala. I also know a few
 ## [Stats](https://github.com/anuraghazra/github-readme-stats)
   
 [![exerinity's GitHub stats](https://ghs.exerinity.gay/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)](https://ghs.exerinity.gay/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)
-[![Most used languages](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord)](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord)
+[![Most used languages](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile)](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile)
 
 ### [Website](https://exerinity.com) - [Socials](https://exerinity.com/sites) - [Email/Signal](https://exerinity.com/hello)
