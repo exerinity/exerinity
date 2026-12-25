@@ -1,7 +1,7 @@
 # haii!!! :33 haiii ^_^ hewwo!!1!1! >////<
 Welcome to my extremely bizarre and untidy GitHub profile! Almost everything, if not everything I've made was created because I couldn't find something exactly right to fit my needs. Which translates to, all of this is absolute lunacy code, or rip-offs of things through the eyes of someone unhinged. Enjoy!! 
 
-I predominantly write in JavaScript (or TypeScript) and Scala. I also know a few tidbits of C, and I mostly work with React. React, either with Vite or Webpack, vanilla CSS or StyleX, that kind of boring stuff...
+I predominantly write in Scala and JavaScript (or TypeScript). I also know a few tidbits of C, and I mostly work with React.
   
 ## [Stats](https://github.com/anuraghazra/github-readme-stats)
 [![Most used languages](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=workbench,mypwaindia,stigmi_reactnative)](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=workbench,mypwaindia,stigmi_reactnative)
