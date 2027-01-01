@@ -9,9 +9,9 @@ I predominantly write in Scala and JavaScript (or TypeScript). I also know a few
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
   
 ## [Stats](https://github.com/anuraghazra/github-readme-stats)
-[![Most used languages](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=mypwaindia,stigmi_reactnative)](https://ghs.exerinity.gay/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=mypwaindia,stigmi_reactnative)
+[![Most used languages](https://github-readme-stats-psi-five-40.vercel.app/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=mypwaindia,stigmi_reactnative)](https://github-readme-stats-psi-five-40.vercel.app/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=mypwaindia,stigmi_reactnative)
 
 
-[![exerinity's GitHub stats](https://ghs.exerinity.gay/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)](https://ghs.exerinity.gay/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)
+[![exerinity's GitHub stats](https://github-readme-stats-psi-five-40.vercel.app/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)](https://github-readme-stats-psi-five-40.vercel.app/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)
 
 ### [Website](https://exerinity.com) - [Socials](https://exerinity.com/sites) - [Email/Signal](https://exerinity.com/hello)
