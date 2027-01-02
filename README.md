@@ -1,17 +1,19 @@
 # haii!!! :33 haiii ^_^ hewwo!!1!1! >////<
-Welcome to my extremely bizarre and untidy GitHub profile! Almost everything, if not everything I've made was created because I couldn't find something exactly right to fit my needs. Which translates to, all of this is absolute lunacy code, or rip-offs of things through the eyes of someone unhinged. Enjoy!! 
+Welcome to my extremely bizarre and untidy GitHub profile! I mostly make media related stuff, like [Xebrine](https://github.com/exerinity/xebrine) & [Voxity](https://github.com/exerinity/voxity), and also some other random stuff like [MyPWAIndia](https://github.com/exerinity/mypwaindia).
 
-I predominantly write in Scala and JavaScript (or TypeScript). I also know a few tidbits of C, and I mostly work with React.
+I started off with random JavaScript tools and Discord bots, mostly [ex3](https://github.com/exerinity/ex3) (started in JS, rewritten in Scala) about 8 years ago, or in 2019. Most of my work is open source and on my profile, sooo... enjoy, I guess?
 
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white) ![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white) ![Apache Pekko](https://img.shields.io/badge/Apache_Pekko-0C7489?style=flat-square&logo=apache&logoColor=white) ![sbt](https://img.shields.io/badge/sbt-380D09?style=flat-square&logo=scala&logoColor=white) ![JDA](https://img.shields.io/badge/JDA-5865F2?style=flat-square&logo=discord&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) ![Scala.js](https://img.shields.io/badge/Scala.js-DC322F?style=flat-square&logo=scala&logoColor=white) ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black) ![Babel](https://img.shields.io/badge/Babel-F9DC3E?style=flat-square&logo=babel&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+I predominantly write JS and Scala. And React. And Bootstrap. Sometimes.
+
+### [Website](https://exerinity.com) - [Socials](https://exerinity.com/sites) - [Email/Signal](https://exerinity.com/hello)
+
+![Scala](bg/scala.svg) ![Java](bg/java.svg) ![Apache Pekko](bg/apache_pekko.svg) ![sbt](bg/sbt.svg) ![JDA](bg/jda.svg) ![TypeScript](bg/typescript.svg) ![JavaScript](bg/javascript.svg) ![React](bg/react.svg) ![React Native](bg/react_native.svg) ![React Router](bg/react_router.svg) ![Sentry](bg/sentry.svg) ![Scala.js](bg/scala_js.svg) ![Webpack](bg/webpack.svg) ![Babel](bg/babel.svg) ![Bootstrap](bg/bootstrap.svg) ![Cloudflare Workers](bg/cloudflare_workers.svg) ![PostgreSQL](bg/postgresql.svg)
+![nginx](bg/nginx.svg)
+![PM2](bg/pm2.svg)
+![FFmpeg](bg/ffmpeg.svg)
   
 ## [Stats](https://github.com/anuraghazra/github-readme-stats)
 [![Most used languages](https://github-readme-stats-psi-five-40.vercel.app/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=mypwaindia,stigmi_reactnative)](https://github-readme-stats-psi-five-40.vercel.app/api/top-langs?username=exerinity&show_icons=true&locale=en&layout=compact&theme=nord&hide=html,css,shell,plpgsql,makefile&exclude_repo=mypwaindia,stigmi_reactnative)
 
 
 [![exerinity's GitHub stats](https://github-readme-stats-psi-five-40.vercel.app/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)](https://github-readme-stats-psi-five-40.vercel.app/api?username=exerinity&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=nord)
-
-### [Website](https://exerinity.com) - [Socials](https://exerinity.com/sites) - [Email/Signal](https://exerinity.com/hello)
